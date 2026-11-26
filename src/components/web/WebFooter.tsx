@@ -82,7 +82,7 @@ export const WebFooter = () => {
         {/* Cierre Inferior */}
         <div className="border-t border-white/[0.04] pt-8 flex flex-col md:flex-row justify-between items-center gap-4 relative z-10">
           <p className="text-[13px] text-[#666666] font-medium" style={{ fontFamily: 'var(--font-secondary)' }}>
-            Copyright © 2026 Scala
+            Copyright © 2026 Scalaops LLC
           </p>
           <div className="flex gap-4 items-center">
             <Link to="/legales/privacidad" className="text-[13px] text-[#666666] hover:text-white transition-colors" style={{ fontFamily: 'var(--font-secondary)' }}>Política de privacidad</Link>

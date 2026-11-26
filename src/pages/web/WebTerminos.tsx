@@ -5,15 +5,15 @@ import { Link } from 'react-router-dom';
 const sections = [
   {
     title: "1. Introducción",
-    content: `Estos Términos y Condiciones regulan el acceso, navegación y uso del sitio web de Scala Ops. Al ingresar, navegar o utilizar este sitio, el usuario declara haber leído, comprendido y aceptado estas condiciones.\n\nSi el usuario no estuviera de acuerdo con estos Términos y Condiciones, deberá abstenerse de utilizar el sitio.`
+    content: `Estos Términos y Condiciones regulan el acceso, navegación y uso del sitio web de Scalaops LLC. Al ingresar, navegar o utilizar este sitio, el usuario declara haber leído, comprendido y aceptado estas condiciones.\n\nSi el usuario no estuviera de acuerdo con estos Términos y Condiciones, deberá abstenerse de utilizar el sitio.`
   },
   {
     title: "2. Identificación",
-    content: `El presente sitio se encuentra identificado comercialmente como Scala Ops y tiene como finalidad brindar información sobre servicios, soluciones, contenidos y formas de contacto vinculadas con consultoría, procesos, ventas, automatización e inteligencia artificial aplicada a empresas.\n\nScala Ops es el nombre comercial de Franco Villa (VILLA, FRANCO), persona humana inscripta ante la Agencia de Recaudación y Control Aduanero (ARCA), con domicilio en Pinamar, Provincia de Buenos Aires, Argentina.\n\nCanal de contacto:\ninfo@scalaops.com\nPinamar, Provincia de Buenos Aires, Argentina`
+    content: `El presente sitio se encuentra identificado comercialmente como Scala Ops, marca de Scalaops LLC, y tiene como finalidad brindar información sobre servicios, soluciones, contenidos y formas de contacto vinculadas con consultoría, procesos, ventas, automatización e inteligencia artificial aplicada a empresas.\n\nEl presente sitio web es propiedad de Scalaops LLC, sociedad de responsabilidad limitada constituida en el Estado de Wyoming, Estados Unidos, identificada con el Employer Identification Number (EIN) 36-5202284, con domicilio registrado en 30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos.\n\nCanal de contacto:\ninfo@scalaops.com\n30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos`
   },
   {
     title: "3. Objeto del sitio",
-    content: `El sitio web de Scala Ops tiene fines informativos, comerciales y de contacto. Su objetivo es presentar servicios, comunicar propuestas de valor, facilitar consultas y permitir que potenciales clientes o interesados puedan ponerse en contacto.\n\nEl sitio no constituye, por sí mismo, una oferta contractual cerrada, ni implica la aceptación automática de clientes, ni genera por sí solo una relación comercial definitiva.`
+    content: `El sitio web de Scalaops LLC tiene fines informativos, comerciales y de contacto. Su objetivo es presentar servicios, comunicar propuestas de valor, facilitar consultas y permitir que potenciales clientes o interesados puedan ponerse en contacto.\n\nEl sitio no constituye, por sí mismo, una oferta contractual cerrada, ni implica la aceptación automática de clientes, ni genera por sí solo una relación comercial definitiva.`
   },
   {
     title: "4. Uso del sitio",
@@ -26,15 +26,15 @@ const sections = [
       "Intentar acceder sin autorización a sistemas, bases de datos o contenidos restringidos",
       "Enviar información falsa, engañosa o de mala fe mediante formularios o canales de contacto"
     ],
-    content2: `Scala Ops podrá limitar, bloquear o restringir el acceso al sitio o a determinadas funcionalidades si detecta usos abusivos, irregulares o contrarios a estos términos.`
+    content2: `Scalaops LLC podrá limitar, bloquear o restringir el acceso al sitio o a determinadas funcionalidades si detecta usos abusivos, irregulares o contrarios a estos términos.`
   },
   {
     title: "5. Propiedad intelectual",
-    content: `Todos los contenidos del sitio, incluyendo textos, diseños, estructuras, nombres, marcas, logotipos, elementos visuales, gráficos, piezas de comunicación, código, recursos audiovisuales y demás materiales, son propiedad de Scala Ops o se utilizan con autorización correspondiente.\n\nQueda prohibida su reproducción, distribución, modificación, publicación, adaptación, explotación o utilización total o parcial sin autorización previa y expresa.`
+    content: `Todos los contenidos del sitio, incluyendo textos, diseños, estructuras, nombres, marcas, logotipos, elementos visuales, gráficos, piezas de comunicación, código, recursos audiovisuales y demás materiales, son propiedad de Scalaops LLC o se utilizan con autorización correspondiente.\n\nQueda prohibida su reproducción, distribución, modificación, publicación, adaptación, explotación o utilización total o parcial sin autorización previa y expresa.`
   },
   {
     title: "6. Información publicada en el sitio",
-    content: `Scala Ops procura que la información del sitio sea clara, actualizada y útil. Sin embargo, no garantiza que todo el contenido se encuentre permanentemente completo, exacto, libre de errores u actualizado en todo momento.\n\nLa información publicada podrá ser modificada, actualizada, reemplazada o eliminada sin previo aviso.`
+    content: `Scalaops LLC procura que la información del sitio sea clara, actualizada y útil. Sin embargo, no garantiza que todo el contenido se encuentre permanentemente completo, exacto, libre de errores u actualizado en todo momento.\n\nLa información publicada podrá ser modificada, actualizada, reemplazada o eliminada sin previo aviso.`
   },
   {
     title: "7. Carácter informativo y no asesoramiento profesional",
@@ -42,39 +42,39 @@ const sections = [
   },
   {
     title: "8. Servicios y contratación",
-    content: `Los servicios mencionados en el sitio son presentados de manera informativa y orientativa. La eventual prestación de servicios por parte de Scala Ops estará sujeta, en cada caso, a evaluación previa, disponibilidad, definición de alcance, propuesta comercial, aceptación expresa y, en su caso, firma de acuerdos específicos.\n\nEl envío de formularios, mensajes o solicitudes a través del sitio no implica aceptación automática, obligación de contratar ni nacimiento inmediato de una relación contractual.`
+    content: `Los servicios mencionados en el sitio son presentados de manera informativa y orientativa. La eventual prestación de servicios por parte de Scalaops LLC estará sujeta, en cada caso, a evaluación previa, disponibilidad, definición de alcance, propuesta comercial, aceptación expresa y, en su caso, firma de acuerdos específicos.\n\nEl envío de formularios, mensajes o solicitudes a través del sitio no implica aceptación automática, obligación de contratar ni nacimiento inmediato de una relación contractual.`
   },
   {
     title: "9. Sin garantía de resultados",
-    content: `Scala Ops no garantiza resultados específicos, ingresos determinados, mejoras exactas, incrementos concretos de ventas ni resultados uniformes para todos los casos. Cualquier referencia a procesos, mejoras, automatización, eficiencia, crecimiento, ventas o resultados responde a objetivos generales, experiencias previas, criterios técnicos o escenarios posibles, pero no debe interpretarse como una promesa infalible o garantía absoluta.\n\nLos resultados pueden variar según múltiples factores, incluyendo la situación previa del cliente, sus procesos internos, su equipo, su ejecución, su mercado, sus recursos, su nivel de adopción, su contexto y otros elementos fuera del control directo de Scala Ops.`
+    content: `Scalaops LLC no garantiza resultados específicos, ingresos determinados, mejoras exactas, incrementos concretos de ventas ni resultados uniformes para todos los casos. Cualquier referencia a procesos, mejoras, automatización, eficiencia, crecimiento, ventas o resultados responde a objetivos generales, experiencias previas, criterios técnicos o escenarios posibles, pero no debe interpretarse como una promesa infalible o garantía absoluta.\n\nLos resultados pueden variar según múltiples factores, incluyendo la situación previa del cliente, sus procesos internos, su equipo, su ejecución, su mercado, sus recursos, su nivel de adopción, su contexto y otros elementos fuera del control directo de Scalaops LLC.`
   },
   {
     title: "10. Limitación de responsabilidad",
-    content: `En la máxima medida permitida por la legislación aplicable, Scala Ops no será responsable por daños directos o indirectos, pérdidas, lucro cesante, interrupciones, errores, omisiones, caídas del sistema, afectaciones comerciales, pérdida de datos, decisiones adoptadas por el usuario o cualquier otro perjuicio derivado del uso o imposibilidad de uso del sitio, de la confianza depositada en sus contenidos o de la interacción con herramientas, integraciones o plataformas de terceros.\n\nEl usuario reconoce que el uso del sitio se realiza bajo su exclusiva responsabilidad.`
+    content: `En la máxima medida permitida por la legislación aplicable, Scalaops LLC no será responsable por daños directos o indirectos, pérdidas, lucro cesante, interrupciones, errores, omisiones, caídas del sistema, afectaciones comerciales, pérdida de datos, decisiones adoptadas por el usuario o cualquier otro perjuicio derivado del uso o imposibilidad de uso del sitio, de la confianza depositada en sus contenidos o de la interacción con herramientas, integraciones o plataformas de terceros.\n\nEl usuario reconoce que el uso del sitio se realiza bajo su exclusiva responsabilidad.`
   },
   {
     title: "11. Herramientas, integraciones y terceros",
-    content: `El sitio puede integrar o vincular herramientas, formularios, servicios de mensajería, plataformas de analítica, publicidad, CRM, email marketing y otros servicios prestados por terceros. Scala Ops no controla de manera integral el funcionamiento, disponibilidad, seguridad o políticas de dichas herramientas externas, por lo que no asume responsabilidad por fallas, interrupciones, cambios o decisiones de terceros.`
+    content: `El sitio puede integrar o vincular herramientas, formularios, servicios de mensajería, plataformas de analítica, publicidad, CRM, email marketing y otros servicios prestados por terceros. Scalaops LLC no controla de manera integral el funcionamiento, disponibilidad, seguridad o políticas de dichas herramientas externas, por lo que no asume responsabilidad por fallas, interrupciones, cambios o decisiones de terceros.`
   },
   {
     title: "12. Disponibilidad del sitio",
-    content: `Scala Ops no garantiza que el sitio se encuentre disponible de manera permanente, continua, ininterrumpida o libre de errores. Podrán realizarse modificaciones, interrupciones, tareas de mantenimiento, actualizaciones o cambios sin previo aviso.`
+    content: `Scalaops LLC no garantiza que el sitio se encuentre disponible de manera permanente, continua, ininterrumpida o libre de errores. Podrán realizarse modificaciones, interrupciones, tareas de mantenimiento, actualizaciones o cambios sin previo aviso.`
   },
   {
     title: "13. Enlaces externos",
-    content: `El sitio puede contener enlaces hacia sitios o servicios de terceros. Esos enlaces son provistos únicamente a efectos de referencia, información o conveniencia. Scala Ops no se responsabiliza por contenidos, políticas, servicios, prácticas, seguridad o condiciones de uso de esos entornos externos.`
+    content: `El sitio puede contener enlaces hacia sitios o servicios de terceros. Esos enlaces son provistos únicamente a efectos de referencia, información o conveniencia. Scalaops LLC no se responsabiliza por contenidos, políticas, servicios, prácticas, seguridad o condiciones de uso de esos entornos externos.`
   },
   {
     title: "14. Datos enviados por el usuario",
-    content: `El usuario garantiza que la información que proporcione a través de formularios o canales de contacto será veraz, actual y suficiente. Scala Ops podrá utilizar esa información conforme a su Política de Privacidad y no será responsable por consecuencias derivadas de datos falsos, incompletos o inexactos enviados por el usuario.`
+    content: `El usuario garantiza que la información que proporcione a través de formularios o canales de contacto será veraz, actual y suficiente. Scalaops LLC podrá utilizar esa información conforme a su Política de Privacidad y no será responsable por consecuencias derivadas de datos falsos, incompletos o inexactos enviados por el usuario.`
   },
   {
     title: "15. Comunicaciones",
-    content: `El envío de datos mediante formularios, WhatsApp, correo electrónico u otros medios habilitados podrá dar lugar a comunicaciones de respuesta, seguimiento o contacto comercial por parte de Scala Ops, dentro del marco de la interacción iniciada y de la Política de Privacidad vigente.`
+    content: `El envío de datos mediante formularios, WhatsApp, correo electrónico u otros medios habilitados podrá dar lugar a comunicaciones de respuesta, seguimiento o contacto comercial por parte de Scalaops LLC, dentro del marco de la interacción iniciada y de la Política de Privacidad vigente.`
   },
   {
     title: "16. Modificaciones",
-    content: `Scala Ops podrá modificar en cualquier momento estos Términos y Condiciones, así como cualquier aspecto del sitio, sus contenidos, funcionalidades, servicios descriptos o formas de contacto, sin necesidad de aviso previo. La versión vigente será la publicada al momento de la consulta.`
+    content: `Scalaops LLC podrá modificar en cualquier momento estos Términos y Condiciones, así como cualquier aspecto del sitio, sus contenidos, funcionalidades, servicios descriptos o formas de contacto, sin necesidad de aviso previo. La versión vigente será la publicada al momento de la consulta.`
   },
   {
     title: "17. Legislación aplicable y jurisdicción",
@@ -82,7 +82,7 @@ const sections = [
   },
   {
     title: "18. Contacto",
-    content: `Para cualquier consulta relacionada con estos Términos y Condiciones, el usuario podrá escribir a:\n\ninfo@scalaops.com\nPinamar, Provincia de Buenos Aires, Argentina`
+    content: `Para cualquier consulta relacionada con estos Términos y Condiciones, el usuario podrá escribir a:\n\ninfo@scalaops.com\n30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos`
   }
 ];
 
@@ -107,7 +107,7 @@ export const WebTerminos = () => {
             className="mb-6"
           >
             <span className="text-[12px] font-medium text-[#666] tracking-wide" style={{ fontFamily: 'var(--font-secondary)' }}>
-              Última actualización: 15 de noviembre de 2026
+              Última actualización: 26 de noviembre de 2026
             </span>
           </motion.div>
 
@@ -128,7 +128,7 @@ export const WebTerminos = () => {
             className="text-[17px] md:text-[19px] text-[#999] leading-[1.6] max-w-[640px]"
             style={{ fontFamily: 'var(--font-secondary)' }}
           >
-            Estas condiciones regulan el uso del sitio web de Scala Ops y la interacción con la información y servicios allí presentados.
+            Estas condiciones regulan el uso del sitio web de Scalaops LLC y la interacción con la información y servicios allí presentados.
           </motion.p>
         </div>
       </section>

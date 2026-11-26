@@ -6,7 +6,7 @@ export const Footer = () => {
       <div className="container-custom flex flex-col items-center gap-6">
         <Logo />
         <p className="text-white/40 text-sm">
-          © {new Date().getFullYear()} SCALA. Todos los derechos reservados.
+          © {new Date().getFullYear()} Scalaops LLC. Todos los derechos reservados.
         </p>
       </div>
     </footer>

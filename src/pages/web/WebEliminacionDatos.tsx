@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 const sections: Array<{ title: string; content: string; list?: string[]; content2?: string; list2?: string[] }> = [
   {
     title: "1. Quién puede pedirlo",
-    content: `Cualquier persona puede pedir que Scala Ops elimine sus datos personales: quienes visitaron este sitio o completaron un formulario, y quienes conversaron por WhatsApp con una empresa que usa Sentinel, el asistente de atención que Scala Ops presta a empresas.`
+    content: `Cualquier persona puede pedir que Scalaops LLC elimine sus datos personales: quienes visitaron este sitio o completaron un formulario, y quienes conversaron por WhatsApp con una empresa que usa Sentinel, el asistente de atención que Scalaops LLC presta a empresas.`
   },
   {
     title: "2. Cómo pedirlo",
@@ -15,7 +15,7 @@ const sections: Array<{ title: string; content: string; list?: string[]; content
       "Si fue por WhatsApp, el nombre de la empresa con la que hablaste",
       "Si querés que se elimine todo o sólo una parte (por ejemplo, una conversación)"
     ],
-    content2: `Si conversaste con una empresa que usa Sentinel, también podés pedírselo directamente a esa empresa: ella es la responsable de tus datos y Scala Ops los elimina por su instrucción.`
+    content2: `Si conversaste con una empresa que usa Sentinel, también podés pedírselo directamente a esa empresa: ella es la responsable de tus datos y Scalaops LLC los elimina por su instrucción.`
   },
   {
     title: "3. Empresas que usan Sentinel",
@@ -27,7 +27,7 @@ const sections: Array<{ title: string; content: string; list?: string[]; content
   },
   {
     title: "5. Más información",
-    content: `El detalle de qué datos tratamos y para qué está en la Política de Privacidad. Responsable: Scala Ops es el nombre comercial de Franco Villa (VILLA, FRANCO), Pinamar, Provincia de Buenos Aires, Argentina. Contacto: info@scalaops.com.`
+    content: `El detalle de qué datos tratamos y para qué está en la Política de Privacidad. Responsable: Scalaops LLC, EIN 36-5202284, 30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos. Contacto: info@scalaops.com.`
   }
 ];
 
@@ -52,7 +52,7 @@ export const WebEliminacionDatos = () => {
             className="mb-6"
           >
             <span className="text-[12px] font-medium text-[#666] tracking-wide" style={{ fontFamily: 'var(--font-secondary)' }}>
-              Última actualización: 15 de noviembre de 2026
+              Última actualización: 26 de noviembre de 2026
             </span>
           </motion.div>
 

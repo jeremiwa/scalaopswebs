@@ -5,15 +5,15 @@ import { Link } from 'react-router-dom';
 const sections = [
   {
     title: "1. Introducción",
-    content: `En Scala Ops valoramos la privacidad de las personas que visitan nuestro sitio web y se contactan con nosotros. Esta Política de Privacidad describe de qué manera recopilamos, utilizamos, almacenamos y protegemos la información que los usuarios nos proporcionan a través de nuestro sitio web, formularios, canales de contacto y herramientas vinculadas.\n\nEl uso del sitio web de Scala Ops implica la lectura y aceptación de esta Política de Privacidad. Si una persona no estuviera de acuerdo con alguna de sus disposiciones, deberá abstenerse de utilizar el sitio y de proporcionar datos personales por medio del mismo.\n\nResponsable: Scala Ops es el nombre comercial de Franco Villa (VILLA, FRANCO), persona humana inscripta ante la Agencia de Recaudación y Control Aduanero (ARCA), con domicilio en Pinamar, Provincia de Buenos Aires, Argentina.`
+    content: `En Scalaops LLC valoramos la privacidad de las personas que visitan nuestro sitio web y se contactan con nosotros. Esta Política de Privacidad describe de qué manera recopilamos, utilizamos, almacenamos y protegemos la información que los usuarios nos proporcionan a través de nuestro sitio web, formularios, canales de contacto y herramientas vinculadas.\n\nEl uso del sitio web de Scalaops LLC implica la lectura y aceptación de esta Política de Privacidad. Si una persona no estuviera de acuerdo con alguna de sus disposiciones, deberá abstenerse de utilizar el sitio y de proporcionar datos personales por medio del mismo.\n\nResponsable: Scalaops LLC, sociedad de responsabilidad limitada constituida en el Estado de Wyoming, Estados Unidos, identificada con el Employer Identification Number (EIN) 36-5202284, con domicilio registrado en 30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos.`
   },
   {
     title: "2. Alcance",
-    content: `Esta política aplica al uso del sitio web de Scala Ops, a los formularios de contacto, a los medios de comunicación integrados en el sitio —incluyendo WhatsApp— y a las herramientas que puedan utilizarse para gestionar consultas, seguimiento comercial, automatización y comunicaciones informativas o comerciales.\n\nTambién aplica a Sentinel, la plataforma de atención y seguimiento comercial por WhatsApp que Scala Ops presta a empresas, en los términos de la sección 12.`
+    content: `Esta política aplica al uso del sitio web de Scalaops LLC, a los formularios de contacto, a los medios de comunicación integrados en el sitio —incluyendo WhatsApp— y a las herramientas que puedan utilizarse para gestionar consultas, seguimiento comercial, automatización y comunicaciones informativas o comerciales.\n\nTambién aplica a Sentinel, la plataforma de atención y seguimiento comercial por WhatsApp que Scalaops LLC presta a empresas, en los términos de la sección 12.`
   },
   {
     title: "3. Información que recopilamos",
-    content: `Scala Ops puede recopilar información personal y comercial proporcionada voluntariamente por el usuario, incluyendo, entre otros, los siguientes datos:`,
+    content: `Scalaops LLC puede recopilar información personal y comercial proporcionada voluntariamente por el usuario, incluyendo, entre otros, los siguientes datos:`,
     list: [
       "Nombre y apellido",
       "Dirección de correo electrónico",
@@ -37,7 +37,7 @@ const sections = [
   },
   {
     title: "4. Cómo recopilamos la información",
-    content: `La información puede ser recopilada por Scala Ops a través de:`,
+    content: `La información puede ser recopilada por Scalaops LLC a través de:`,
     list: [
       "Formularios completados por el usuario",
       "Mensajes enviados por WhatsApp",
@@ -49,7 +49,7 @@ const sections = [
   },
   {
     title: "5. Finalidad del tratamiento de la información",
-    content: `La información recopilada podrá ser utilizada por Scala Ops para:`,
+    content: `La información recopilada podrá ser utilizada por Scalaops LLC para:`,
     list: [
       "Responder consultas y solicitudes",
       "Contactar a potenciales clientes",
@@ -66,11 +66,11 @@ const sections = [
   },
   {
     title: "6. Base de uso y consentimiento",
-    content: `Al completar un formulario, escribir por WhatsApp, enviar un correo o interactuar con el sitio, el usuario consiente el tratamiento de sus datos conforme a esta Política de Privacidad. Ese consentimiento podrá ser utilizado como base para responder su consulta, mantener comunicaciones relacionadas con los servicios de Scala Ops y gestionar acciones comerciales o informativas razonablemente vinculadas.`
+    content: `Al completar un formulario, escribir por WhatsApp, enviar un correo o interactuar con el sitio, el usuario consiente el tratamiento de sus datos conforme a esta Política de Privacidad. Ese consentimiento podrá ser utilizado como base para responder su consulta, mantener comunicaciones relacionadas con los servicios de Scalaops LLC y gestionar acciones comerciales o informativas razonablemente vinculadas.`
   },
   {
     title: "7. Cookies y tecnologías de seguimiento",
-    content: `El sitio de Scala Ops puede utilizar cookies, píxeles y tecnologías similares con fines técnicos, analíticos, funcionales y comerciales. Estas herramientas permiten, entre otras cosas:`,
+    content: `El sitio de Scalaops LLC puede utilizar cookies, píxeles y tecnologías similares con fines técnicos, analíticos, funcionales y comerciales. Estas herramientas permiten, entre otras cosas:`,
     list: [
       "Recordar preferencias del usuario",
       "Comprender cómo se utiliza el sitio",
@@ -82,19 +82,19 @@ const sections = [
   },
   {
     title: "8. Herramientas de terceros",
-    content: `Scala Ops puede utilizar servicios de terceros para gestionar formularios, análisis, CRM, automatizaciones, comunicaciones por email, mensajería, marketing y medición publicitaria. En la medida en que dichas herramientas intervengan en el tratamiento de datos, el usuario reconoce que parte de la información podría ser procesada por esos proveedores según sus propios términos y políticas.\n\nScala Ops procura utilizar herramientas razonablemente adecuadas para la actividad desarrollada, pero no asume responsabilidad por políticas, prácticas o decisiones propias de terceros ajenos a su control directo.`
+    content: `Scalaops LLC puede utilizar servicios de terceros para gestionar formularios, análisis, CRM, automatizaciones, comunicaciones por email, mensajería, marketing y medición publicitaria. En la medida en que dichas herramientas intervengan en el tratamiento de datos, el usuario reconoce que parte de la información podría ser procesada por esos proveedores según sus propios términos y políticas.\n\nScalaops LLC procura utilizar herramientas razonablemente adecuadas para la actividad desarrollada, pero no asume responsabilidad por políticas, prácticas o decisiones propias de terceros ajenos a su control directo.`
   },
   {
     title: "9. Conservación de la información",
-    content: `Los datos podrán conservarse durante el tiempo que resulte razonablemente necesario para cumplir con las finalidades para las que fueron recopilados, incluyendo contacto comercial, seguimiento de consultas, organización interna, cumplimiento de obligaciones y resguardo de antecedentes de interacción.\n\nScala Ops podrá eliminar, anonimizar o depurar información cuando considere que ya no resulta necesaria para los fines perseguidos o cuando corresponda hacerlo.`
+    content: `Los datos podrán conservarse durante el tiempo que resulte razonablemente necesario para cumplir con las finalidades para las que fueron recopilados, incluyendo contacto comercial, seguimiento de consultas, organización interna, cumplimiento de obligaciones y resguardo de antecedentes de interacción.\n\nScalaops LLC podrá eliminar, anonimizar o depurar información cuando considere que ya no resulta necesaria para los fines perseguidos o cuando corresponda hacerlo.`
   },
   {
     title: "10. Protección de la información",
-    content: `Scala Ops adopta medidas razonables de organización, gestión y seguridad orientadas a proteger la información contra accesos no autorizados, pérdida, alteración o divulgación indebida. Sin perjuicio de ello, ningún sistema de transmisión o almacenamiento de datos puede garantizar una seguridad absoluta.\n\nEn consecuencia, Scala Ops no garantiza que el sitio, las bases de datos o los sistemas utilizados sean totalmente invulnerables, aunque procura aplicar criterios razonables de protección de la información.`
+    content: `Scalaops LLC adopta medidas razonables de organización, gestión y seguridad orientadas a proteger la información contra accesos no autorizados, pérdida, alteración o divulgación indebida. Sin perjuicio de ello, ningún sistema de transmisión o almacenamiento de datos puede garantizar una seguridad absoluta.\n\nEn consecuencia, Scalaops LLC no garantiza que el sitio, las bases de datos o los sistemas utilizados sean totalmente invulnerables, aunque procura aplicar criterios razonables de protección de la información.`
   },
   {
     title: "11. Compartición de datos",
-    content: `Scala Ops no vende datos personales a terceros. Sin embargo, podrá compartir información con proveedores, plataformas o herramientas que intervengan en tareas vinculadas con:`,
+    content: `Scalaops LLC no vende datos personales a terceros. Sin embargo, podrá compartir información con proveedores, plataformas o herramientas que intervengan en tareas vinculadas con:`,
     list: [
       "Analítica",
       "Publicidad",
@@ -109,7 +109,7 @@ const sections = [
   },
   {
     title: "12. Datos que Sentinel procesa por cuenta de empresas clientes",
-    content: `Scala Ops presta a empresas el servicio Sentinel, un asistente que atiende y da seguimiento por WhatsApp a las personas que se contactan con esas empresas. Para hacerlo, la empresa conecta su cuenta de WhatsApp Business a Sentinel, ya sea mediante la plataforma oficial de WhatsApp Business de Meta (WhatsApp Business Platform / Cloud API) o mediante otras integraciones autorizadas por la empresa.\n\nEn ese caso, la empresa cliente es la responsable del tratamiento de los datos de sus contactos y Scala Ops actúa como encargado del tratamiento: trata esos datos sólo por cuenta y según las instrucciones de la empresa, para prestarle el servicio. Los datos que pueden tratarse son:`,
+    content: `Scalaops LLC presta a empresas el servicio Sentinel, un asistente que atiende y da seguimiento por WhatsApp a las personas que se contactan con esas empresas. Para hacerlo, la empresa conecta su cuenta de WhatsApp Business a Sentinel, ya sea mediante la plataforma oficial de WhatsApp Business de Meta (WhatsApp Business Platform / Cloud API) o mediante otras integraciones autorizadas por la empresa.\n\nEn ese caso, la empresa cliente es la responsable del tratamiento de los datos de sus contactos y Scalaops LLC actúa como encargado del tratamiento: trata esos datos sólo por cuenta y según las instrucciones de la empresa, para prestarle el servicio. Los datos que pueden tratarse son:`,
     list: [
       "Número de teléfono y nombre de perfil de WhatsApp de quien escribe",
       "Mensajes de texto, notas de voz, imágenes, videos y documentos enviados o recibidos en la conversación",
@@ -117,7 +117,7 @@ const sections = [
       "Origen del contacto, como el anuncio o formulario por el que llegó",
       "Datos que la propia empresa carga sobre sus contactos (por ejemplo, etapa comercial o notas)"
     ],
-    content2: `Esos datos se usan para responder y dar seguimiento a las consultas en nombre de la empresa, transcribir notas de voz y describir imágenes para poder responderlas, mostrarle las conversaciones al equipo de la empresa y generarle métricas de su atención. No se usan para fines propios de Scala Ops, no se venden ni se comparten con otras empresas clientes.\n\nPara prestar el servicio intervienen proveedores que procesan esos datos por cuenta de Scala Ops: Meta Platforms (WhatsApp), proveedores de infraestructura y bases de datos en la nube, y proveedores de modelos de inteligencia artificial contratados por API para generar respuestas, transcribir audio y describir imágenes, según sus condiciones de uso por API.\n\nLos datos se conservan mientras la empresa cliente mantenga el servicio. Cuando la empresa desconecta su cuenta o da de baja el servicio, o cuando lo pide, Scala Ops elimina los datos de sus contactos, salvo que una norma obligue a conservarlos. Las credenciales de acceso que Meta entrega para operar cada cuenta se guardan en bases de datos de acceso restringido y se usan sólo para prestar el servicio a esa empresa.`
+    content2: `Esos datos se usan para responder y dar seguimiento a las consultas en nombre de la empresa, transcribir notas de voz y describir imágenes para poder responderlas, mostrarle las conversaciones al equipo de la empresa y generarle métricas de su atención. No se usan para fines propios de Scalaops LLC, no se venden ni se comparten con otras empresas clientes.\n\nPara prestar el servicio intervienen proveedores que procesan esos datos por cuenta de Scalaops LLC: Meta Platforms (WhatsApp), proveedores de infraestructura y bases de datos en la nube, y proveedores de modelos de inteligencia artificial contratados por API para generar respuestas, transcribir audio y describir imágenes, según sus condiciones de uso por API.\n\nLos datos se conservan mientras la empresa cliente mantenga el servicio. Cuando la empresa desconecta su cuenta o da de baja el servicio, o cuando lo pide, Scalaops LLC elimina los datos de sus contactos, salvo que una norma obligue a conservarlos. Las credenciales de acceso que Meta entrega para operar cada cuenta se guardan en bases de datos de acceso restringido y se usan sólo para prestar el servicio a esa empresa.`
   },
   {
     title: "13. Eliminación de datos",
@@ -125,27 +125,27 @@ const sections = [
   },
   {
     title: "14. Derechos del usuario",
-    content: `El usuario podrá solicitar, cuando corresponda y conforme a la normativa aplicable, el acceso, actualización o rectificación de sus datos personales, así como realizar consultas sobre el tratamiento de su información.\n\nPara ello podrá escribir a: info@scalaops.com\n\nScala Ops hará esfuerzos razonables para atender solicitudes legítimas dentro de un plazo razonable, sin perjuicio de las limitaciones técnicas, operativas o legales que pudieran existir.`
+    content: `El usuario podrá solicitar, cuando corresponda y conforme a la normativa aplicable, el acceso, actualización o rectificación de sus datos personales, así como realizar consultas sobre el tratamiento de su información.\n\nPara ello podrá escribir a: info@scalaops.com\n\nScalaops LLC hará esfuerzos razonables para atender solicitudes legítimas dentro de un plazo razonable, sin perjuicio de las limitaciones técnicas, operativas o legales que pudieran existir.`
   },
   {
     title: "15. Comunicaciones comerciales",
-    content: `Al proporcionar sus datos mediante formularios o canales de contacto, el usuario acepta que Scala Ops pueda enviar comunicaciones vinculadas a sus servicios, contenidos, novedades o propuestas comerciales, siempre que exista una relación razonable con la interacción iniciada por el usuario o con el interés manifestado.\n\nEl usuario podrá solicitar dejar de recibir dichas comunicaciones escribiendo a info@scalaops.com.`
+    content: `Al proporcionar sus datos mediante formularios o canales de contacto, el usuario acepta que Scalaops LLC pueda enviar comunicaciones vinculadas a sus servicios, contenidos, novedades o propuestas comerciales, siempre que exista una relación razonable con la interacción iniciada por el usuario o con el interés manifestado.\n\nEl usuario podrá solicitar dejar de recibir dichas comunicaciones escribiendo a info@scalaops.com.`
   },
   {
     title: "16. Menores de edad",
-    content: `El sitio y los servicios descriptos por Scala Ops no están dirigidos específicamente a menores de edad. Si un menor proporciona información sin la debida intervención de sus representantes legales, dicha situación deberá ser informada para que Scala Ops evalúe su eventual eliminación.`
+    content: `El sitio y los servicios descriptos por Scalaops LLC no están dirigidos específicamente a menores de edad. Si un menor proporciona información sin la debida intervención de sus representantes legales, dicha situación deberá ser informada para que Scalaops LLC evalúe su eventual eliminación.`
   },
   {
     title: "17. Enlaces externos",
-    content: `El sitio puede incluir enlaces a sitios, servicios o plataformas de terceros. Scala Ops no controla ni garantiza las políticas de privacidad, prácticas o contenidos de dichos entornos externos, por lo que recomienda a cada usuario revisar sus términos y políticas de manera independiente.`
+    content: `El sitio puede incluir enlaces a sitios, servicios o plataformas de terceros. Scalaops LLC no controla ni garantiza las políticas de privacidad, prácticas o contenidos de dichos entornos externos, por lo que recomienda a cada usuario revisar sus términos y políticas de manera independiente.`
   },
   {
     title: "18. Cambios en esta política",
-    content: `Scala Ops podrá modificar esta Política de Privacidad en cualquier momento, especialmente ante cambios en el sitio, en las herramientas utilizadas, en la forma de prestar servicios o en la normativa aplicable. La versión vigente será la publicada en el sitio al momento de la consulta.`
+    content: `Scalaops LLC podrá modificar esta Política de Privacidad en cualquier momento, especialmente ante cambios en el sitio, en las herramientas utilizadas, en la forma de prestar servicios o en la normativa aplicable. La versión vigente será la publicada en el sitio al momento de la consulta.`
   },
   {
     title: "19. Contacto",
-    content: `Para consultas relacionadas con esta Política de Privacidad o con el uso de datos, el usuario puede contactarse a:\n\ninfo@scalaops.com\nPinamar, Provincia de Buenos Aires, Argentina`
+    content: `Para consultas relacionadas con esta Política de Privacidad o con el uso de datos, el usuario puede contactarse a:\n\ninfo@scalaops.com\n30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos`
   }
 ];
 
@@ -170,7 +170,7 @@ export const WebPrivacidad = () => {
             className="mb-6"
           >
             <span className="text-[12px] font-medium text-[#666] tracking-wide" style={{ fontFamily: 'var(--font-secondary)' }}>
-              Última actualización: 15 de noviembre de 2026
+              Última actualización: 26 de noviembre de 2026
             </span>
           </motion.div>
 
@@ -191,7 +191,7 @@ export const WebPrivacidad = () => {
             className="text-[17px] md:text-[19px] text-[#999] leading-[1.6] max-w-[640px]"
             style={{ fontFamily: 'var(--font-secondary)' }}
           >
-            Conocé cómo recopilamos, utilizamos y protegemos la información de quienes interactúan con Scala Ops.
+            Conocé cómo recopilamos, utilizamos y protegemos la información de quienes interactúan con Scalaops LLC.
           </motion.p>
         </div>
       </section>
