@@ -27,7 +27,7 @@ const sections: Array<{ title: string; content: string; list?: string[]; content
   },
   {
     title: "5. Más información",
-    content: `El detalle de qué datos tratamos y para qué está en la Política de Privacidad. Responsable: Scalaops LLC, EIN 36-5202284, 30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos. Contacto: info@scalaops.com.`
+    content: `El detalle de qué datos tratamos y para qué está en la Política de Privacidad. Responsable: Scalaops LLC, EIN 36-5202284, 30 N Gould St, Ste N, Sheridan, Wyoming, 82801, Estados Unidos. Scala Ops es el nombre comercial de Franco Villa (VILLA, FRANCO), Pinamar, Provincia de Buenos Aires, Argentina. Contacto: info@scalaops.com.`
   }
 ];
 
