@@ -147,6 +147,8 @@ export default function App() {
         <Route path="/agente-ia" element={<AgenteIA />} />
         <Route path="/formulario" element={<Formulario />} />
         <Route path="/gracias-por-contactarnos" element={<Gracias />} />
+        {/* Factura menos de USD 5.000: la misma página de gracias, sin el Lead del pixel de Meta. */}
+        <Route path="/gracias" element={<Gracias avisarAMeta={false} />} />
         <Route path="/prueba123" element={<TradingDashboard />} />
 
         {/* ── Redirect legacy /web/* URLs ── */}

@@ -2,7 +2,7 @@
  * Landing /meta-ads — SCALA como AGENCIA DE META ADS.
  * Página NUEVA, independiente de /por-que-scala (no comparte componentes editables).
  *
- * Estructura: Header · Hero · Qué hacemos · Testimonios · Cierre · Footer (+ barra fija mobile).
+ * Estructura: Header · Hero · Qué hacemos · Testimonios · Clientes (capturas + videos) · Cierre · Footer (+ barra fija mobile).
  * Los CTA abren el formulario propio en un modal (MetaLeadModalProvider), sin salir de la página.
  * TODO: mientras el carrusel de testimonios de texto esté apagado / sin reales, va noindex.
  */
@@ -12,6 +12,7 @@ import { MetaHeader } from '../components/meta-ads/MetaHeader';
 import { MetaHero } from '../components/meta-ads/MetaHero';
 import { MetaQueHacemos } from '../components/meta-ads/MetaQueHacemos';
 import { MetaTestimonios } from '../components/meta-ads/MetaTestimonios';
+import { MetaClientesConfian } from '../components/meta-ads/MetaClientesConfian';
 import { MetaCierre } from '../components/meta-ads/MetaCierre';
 import { MetaStickyCTA } from '../components/meta-ads/MetaStickyCTA';
 import { MetaLeadModalProvider } from '../components/meta-ads/MetaLeadModal';
@@ -31,6 +32,7 @@ export function MetaAds() {
           <MetaHero />
           <MetaQueHacemos />
           <MetaTestimonios />
+          <MetaClientesConfian />
           <MetaCierre />
         </main>
         {/* pb extra en mobile para que la barra fija nunca tape el footer */}

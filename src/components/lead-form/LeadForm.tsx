@@ -3,7 +3,8 @@
  * Dos pasos: datos de contacto y datos del negocio (con facturación, capital si factura
  * menos de USD 3.000, y a cuánto quiere llevarla).
  * Envía a /api/lead, que lo reenvía a Sentinel (CRM + WhatsApp de apertura) y, si factura
- * USD 3.000 o más, le avisa a Meta con SubmitApplication (ver calificacion.ts).
+ * USD 5.000 o más, le avisa a Meta con SubmitApplication (ver calificacion.ts). Con menos de
+ * USD 5.000 termina en /gracias, la página de gracias sin el Lead de Meta.
  * El país se preselecciona por la IP del visitante (/api/geo) y el número se comprueba
  * contra WhatsApp antes de pasar al paso 2 (/api/check-whatsapp).
  * Se usa en /formulario y en el modal de /meta-ads.
@@ -30,6 +31,7 @@ import {
   FACTURACION_PIDE_CAPITAL,
   PIXEL_CAMPANAS,
   calificaParaMeta,
+  facturaMenosDe5k,
 } from '../../../api/_lib/calificacion';
 
 type Campo =
@@ -314,12 +316,14 @@ export function LeadForm() {
     const w = window as any;
     if (w.dataLayer) w.dataLayer.push({ event: 'form_submitted', form_name: 'aplicacion_scala', pagina: window.location.pathname });
     if (w.fbq) w.fbq('trackSingle', '2374948116336820', 'Lead');
-    // Calificado (factura USD 3.000 o más): el mismo evento que manda el servidor por Conversions API, con el mismo id.
+    // Calificado (factura USD 5.000 o más): el mismo evento que manda el servidor por Conversions API, con el mismo id.
     if (w.fbq && calificaParaMeta(v.facturacion)) {
       w.fbq('trackSingle', PIXEL_CAMPANAS, EVENTO_CALIFICADO, { facturacion_mensual: v.facturacion }, { eventID: eventId.current });
     }
     // Recién después de los eventos. "envio" identifica este envío: la página de gracias dispara su Lead una sola vez por envío.
-    navigate('/gracias-por-contactarnos', { state: { envio: eventId.current, ...(whatsapp ? { whatsapp } : {}) } });
+    // Si factura menos de USD 5.000 va a /gracias: la misma página, pero sin el Lead del pixel de las campañas.
+    const destino = facturaMenosDe5k(v.facturacion) ? '/gracias' : '/gracias-por-contactarnos';
+    navigate(destino, { state: { envio: eventId.current, ...(whatsapp ? { whatsapp } : {}) } });
   };
 
   /**

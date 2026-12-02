@@ -45,7 +45,12 @@ function avisarAperturaWhatsApp(modo: 'boton' | 'automatico') {
     (w.dataLayer = w.dataLayer || []).push({ event: 'whatsapp_abierto', modo, pagina: window.location.pathname });
 }
 
-export const Gracias = () => {
+/**
+ * Página de gracias del formulario. Hay dos rutas con la misma página:
+ * - /gracias-por-contactarnos (factura USD 5.000 o más): le avisa el Lead a Meta.
+ * - /gracias (factura menos de USD 5.000): todo igual, pero sin el Lead (avisarAMeta={false}).
+ */
+export const Gracias = ({ avisarAMeta = true }: { avisarAMeta?: boolean }) => {
     const estado = (useLocation().state ?? {}) as EstadoGracias;
     const whatsapp = typeof estado.whatsapp === 'string' && estado.whatsapp.startsWith('https://wa.me/') ? estado.whatsapp : '';
     const celular = useMemo(esCelular, []);
@@ -55,7 +60,7 @@ export const Gracias = () => {
         // Conversión: al cargar la página post-formulario disparamos el Lead del pixel nuevo (una vez por envío).
         const w = window as any;
         const claveLead = `scala_lead_${estado.envio}`;
-        if (w.fbq && (!estado.envio || !yaPaso(claveLead))) {
+        if (avisarAMeta && w.fbq && (!estado.envio || !yaPaso(claveLead))) {
             w.fbq('trackSingle', '4697348820512055', 'Lead');
             if (estado.envio) marcar(claveLead);
         }
@@ -70,7 +75,7 @@ export const Gracias = () => {
         return () => window.clearTimeout(t);
         // Por envío: si la página ya estaba montada y llega otro envío, corre de nuevo.
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [estado.envio, whatsapp, celular]);
+    }, [estado.envio, whatsapp, celular, avisarAMeta]);
 
     return (
         <div className="min-h-screen flex items-center justify-center bg-[#000000] px-4 relative overflow-hidden">

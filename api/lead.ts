@@ -7,7 +7,7 @@
  * escriba al teléfono que reciba. La URL vive en SENTINEL_FORM_INTAKE_URL, del
  * lado del servidor, y acá se valida, se frena el abuso básico y se arma el payload.
  *
- * Si el lead factura USD 3.000 o más, además se le avisa a Meta por Conversions API
+ * Si el lead factura USD 5.000 o más, además se le avisa a Meta por Conversions API
  * (SubmitApplication, ver _lib/metaCapi.ts). A Sentinel le llegan todos, califiquen o no.
  *
  * Redirección a WhatsApp: se le pide a Sentinel (redirect_whatsapp) que no le escriba al
@@ -194,7 +194,7 @@ export default async function handler(req: any, res: any) {
             return res.status(502).json({ error: 'No pudimos registrar tus datos. Probá de nuevo en unos segundos.' });
         }
 
-        // Recién con el lead aceptado, y sólo si factura USD 3.000 o más, se le avisa a Meta.
+        // Recién con el lead aceptado, y sólo si factura USD 5.000 o más, se le avisa a Meta.
         // Si la persona reintenta tras un error, el event_id es el mismo y Meta no lo cuenta dos veces.
         if (eventId && calificaParaMeta(facturacion)) {
             const meta = await enviarEventoCalificado({
